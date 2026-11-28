@@ -166,3 +166,25 @@ Developed as an independent portfolio project to demonstrate practical capabilit
 - Data Quality
 - Data Governance
 - Decision Support
+
+
+## Development Setup
+
+### Prerequisites
+
+The project uses the following tools:
+
+- Python 
+- Visual Studio Code
+- Git
+- PostgreSQL
+- Power BI Desktop
+
+### Local Workspace
+
+1. Clone or download the project repository.
+2. Open the project root folder in Visual Studio Code.
+3. Use the integrated terminal to manage project files.
+4. Use Git to track changes and maintain project history.
+
+Project dependencies and execution instructions will be documented as the development pipeline is implemented.
