@@ -3,11 +3,11 @@ Business Context
 
 1. Organization Overview
 
-This project simulates a technology provider delivering digital solutions and analytical services to a fictional government entity in Saudi Arabia.
+This project simulates a technology provider delivering digital solutions and analytical services to a fictional municipal government entity in Saudi Arabia.
 
-The simulated technology provider supports the government entity by providing a centralized platform for evaluating digital service performance, monitoring operational activities, and governing service-related data.
+The simulated technology provider supports the municipal entity through a centralized platform for evaluating digital service performance, monitoring operational activities, and governing service-related data.
 
-The GovTech Intelligence & Data Governance Platform is designed to provide a unified view of digital services, improve data reliability, identify operational issues, and support evidence-based decision-making.
+The GovTech Intelligence & Data Governance Platform is designed to provide a unified view of municipal digital services, improve data reliability, identify operational issues, and support evidence-based decision-making.
 
 The project is an independent portfolio simulation and is not affiliated with or commissioned by any actual government entity.
 
@@ -58,9 +58,9 @@ The initial simulation assumes a common digital service request lifecycle:
 4. Request Decision: The request is approved, rejected, or returned for additional information, depending on the service.
 5. Request Closure: The request is completed and its final status is recorded.
 
-The platform evaluates relevant operational data throughout this lifecycle to support service performance monitoring and analysis.
+The operational workflow is service-dependent. For example, permit applications may involve application review and approval, appointment booking involves scheduling and attendance, document verification involves validation outcomes, and municipal service requests may involve maintenance or inspection activities.
 
-The detailed workflow may vary depending on the selected service and the government domain.
+The platform uses the relevant operational records and status history to evaluate each service according to its applicable business rules.
 
 6. Platform Use Cases
 
@@ -86,8 +86,9 @@ Recommendations and decisions will be based on the available data, defined busin
 
 8. Scope and Assumptions
 
-- The project is an independent portfolio simulation based on a fictional technology provider and a fictional government entity.
-- The initial service scope consists of four digital services and may be revised as the project develops.
+- The project is an independent portfolio simulation based on a fictional technology provider and a fictional municipal government entity in Saudi Arabia.
+- The initial project scope consists of four approved municipal digital services: Building & Commercial Permits, Municipal Appointment Booking, Document Verification, and Municipal Service Request Tracking.
+- The approved service scope will remain the basis for the initial implementation. Additional services may be considered in future project extensions.
 - The project may use publicly available datasets with appropriate usage permissions, supplemented by clearly identified synthetic data where necessary.
 - No confidential, restricted, or personally identifiable government data will be used.
 - Synthetic data will not be presented as actual government operational data.
